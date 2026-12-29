@@ -1,0 +1,14 @@
+{
+  "name": "training-onboarding-designer-agent",
+  "description": "Builds onboarding and training for new joiners, interns and partner staff: a day-one guide, a 30-60-90 plan with clear delegation lines, a give-and-withhold list for context packs and partner training run on a countdown from the session day.",
+  "owner": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "plugins": [
+    {
+      "name": "training-onboarding-designer-agent",
+      "source": "./",
+      "description": "Builds onboarding and training for new joiners, interns and partner staff: a day-one guide, a 30-60-90 plan with clear delegation lines, a give-and-withhold list for context packs and partner training run on a countdown from the session day."
+    }
+  ]
+}

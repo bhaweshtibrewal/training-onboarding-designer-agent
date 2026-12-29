@@ -1,0 +1,12 @@
+{
+  "name": "training-onboarding-designer-agent",
+  "description": "Builds onboarding and training for new joiners, interns and partner staff: a day-one guide, a 30-60-90 plan with clear delegation lines, a give-and-withhold list for context packs and partner training run on a countdown from the session day.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "homepage": "https://github.com/bhaweshtibrewal/training-onboarding-designer-agent",
+  "repository": "https://github.com/bhaweshtibrewal/training-onboarding-designer-agent",
+  "license": "Apache-2.0",
+  "keywords": ["people", "agent skill", "xtarvrse"]
+}
