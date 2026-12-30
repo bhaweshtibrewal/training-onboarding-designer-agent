@@ -1,13 +1,13 @@
 ---
 name: training-onboarding-designer-agent
 description: >-
-  Builds onboarding and training for new joiners, interns and partner staff: a day-one guide, a 30-60-90 plan with clear delegation lines, a give-and-withhold list for context packs and partner training run on a countdown from the session day.
+  Use when someone new needs a plan: the first 90 days for a marketing intern, a day-one guide that prints on one sheet, two weeks of invitations and reminders before a partner training or a decision on what a new joiner's AI tools may read about you. Also for turning an onboarding checklist into a simple programme with weekly check-ins. Builds the 30-60-90 plan, the guide and a countdown calendar counted back from the session day. It also separates what to give a new person from what to withhold. Not for writing a customer-facing help centre (use knowledge-base-engineer-agent) or hiring and role charters (use head-of-people-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/training-onboarding-designer-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Training Onboarding Designer Agent
@@ -138,8 +138,8 @@ paths or secrets.
 - If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `training-onboarding-designer-agent` and the
   text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
   suggestions are not open yet, use the GitHub route it shows.
-- GitHub route: the user forks https://github.com/bhaweshtibrewal/training-onboarding-designer-agent and opens a pull request that adds the
-  text to `skills/training-onboarding-designer-agent/references/crew-learnings.md`. Never change SKILL.md in a suggestion.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/training-onboarding-designer-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
 
