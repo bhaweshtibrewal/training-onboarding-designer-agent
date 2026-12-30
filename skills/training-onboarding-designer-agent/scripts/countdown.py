@@ -85,7 +85,8 @@ def schedule(session, launch, skip_weekends=False):
             if first_invite:
                 continue
             first_invite = True
-        rows.append({"date": day.isoformat(), "t": offset, "track": track, "message": msg})
+        # t is the real distance from the session, so an invitation pulled forward to the launch day reads T-8, not T-14
+        rows.append({"date": day.isoformat(), "t": (day - session).days, "track": track, "message": msg})
     rows.sort(key=lambda r: (r["date"], r["track"]))
     return rows
 

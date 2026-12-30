@@ -85,3 +85,11 @@ def test_runs_with_no_crew_folder_and_reads_profile():
         with contextlib.redirect_stdout(out2):
             assert mod.main(["--session", "2026-03-20", "--launch", "2026-03-01"]) in (0, None)
     _in_temp_dir(body)
+
+
+def test_t_label_matches_the_date_when_the_runway_is_short():
+    import datetime as dt
+    rows = C.schedule(dt.date(2026, 3, 18), dt.date(2026, 3, 10))
+    first = rows[0]
+    assert first["message"] == "invitation" and first["date"] == "2026-03-10" and first["t"] == -8
+    assert all(r["t"] == (dt.date.fromisoformat(r["date"]) - dt.date(2026, 3, 18)).days for r in rows)
