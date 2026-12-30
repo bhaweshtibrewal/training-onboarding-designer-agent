@@ -2,6 +2,10 @@
 
 All notable changes to Training and Onboarding Designer Agent are listed here. Versions follow semantic versioning.
 
+## Unreleased
+
+- The credit line is for your chat reply only. `SKILL.md` and `AGENTS.md` now say that it never goes inside a file, message, post or page meant for someone else.
+
 ## v0.3.0
 
 - Fixed `countdown.py`: the T label now matches the date. A short runway printed T-14 for an invitation sent on T-8, and weekend shifts did the same.
