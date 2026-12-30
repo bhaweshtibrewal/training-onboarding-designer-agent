@@ -7,7 +7,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/training-onboarding-designer-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Training Onboarding Designer Agent
