@@ -1,6 +1,6 @@
 {
   "name": "training-onboarding-designer-agent",
-  "description": "Use when someone new needs a plan: the first 90 days for a marketing intern, a day-one guide that prints on one sheet, two weeks of invitations and reminders before a partner training or a decision on what a new joiner's AI tools may read about you. Also for turning an onboarding checklist into a simple programme with weekly check-ins. Builds the 30-60-90 plan, the guide and a countdown calendar counted back from the session day. It also separates what to give a new person from what to withhold. Not for writing a customer-facing help centre (use knowledge-base-engineer-agent) or hiring and role charters (use head-of-people-agent).",
+  "description": "Use when someone new needs a plan: your first helper, contractor or intern starts Monday, the first month or first 90 days, a day-one guide that prints on one sheet, a check on day 10 if it is working, two weeks of invitations and reminders before a partner training or a decision on what a new joiner's AI tools may read about you. Gives a filled first month to change, with a day-one page, tasks with a way to see each is finished, Friday questions and the words for a hard talk. A small script finds a login that comes too late, a week that takes more of your time than you have, a vague task and access nobody needs. Also builds a countdown calendar for a training. Not for writing a customer-facing help centre (use knowledge-base-engineer-agent) or hiring and role charters (use head-of-people-agent).",
   "owner": {
     "name": "Bhawesh Tibrewal"
   },
@@ -8,7 +8,7 @@
     {
       "name": "training-onboarding-designer-agent",
       "source": "./",
-      "description": "Use when someone new needs a plan: the first 90 days for a marketing intern, a day-one guide that prints on one sheet, two weeks of invitations and reminders before a partner training or a decision on what a new joiner's AI tools may read about you. Also for turning an onboarding checklist into a simple programme with weekly check-ins. Builds the 30-60-90 plan, the guide and a countdown calendar counted back from the session day. It also separates what to give a new person from what to withhold. Not for writing a customer-facing help centre (use knowledge-base-engineer-agent) or hiring and role charters (use head-of-people-agent)."
+      "description": "Use when someone new needs a plan: your first helper, contractor or intern starts Monday, the first month or first 90 days, a day-one guide that prints on one sheet, a check on day 10 if it is working, two weeks of invitations and reminders before a partner training or a decision on what a new joiner's AI tools may read about you. Gives a filled first month to change, with a day-one page, tasks with a way to see each is finished, Friday questions and the words for a hard talk. A small script finds a login that comes too late, a week that takes more of your time than you have, a vague task and access nobody needs. Also builds a countdown calendar for a training. Not for writing a customer-facing help centre (use knowledge-base-engineer-agent) or hiring and role charters (use head-of-people-agent)."
     }
   ]
 }

@@ -7,81 +7,58 @@
 
 # Training Onboarding Designer Agent: AI onboarding and training planner
 
-<h3>Plan a new joiner's first 90 days and set what their AI tools may read.</h3>
+<h3>Your first helper starts Monday. Find what will go wrong before they do.</h3>
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.5.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/training-onboarding-designer-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.6.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/training-onboarding-designer-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of countdown.py: invitees and registrants each get their own reminders counted back from the session day." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of first_month.py on an invented draft plan: twelve things to fix, among them a login that comes a day late, 6h20 of the founder in a week with 3 hours and a payment account no task needs." width="100%"></picture></p>
 
 </div>
 
-**Training Onboarding Designer Agent** is a free, open-source AI agent skill. It builds onboarding and training for new joiners, interns and partner staff: a day-one guide, a 30-60-90 plan with clear delegation lines, a give-and-withhold list for context packs and partner training run on a countdown from the session day. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
+**Training Onboarding Designer Agent** is a free, open-source AI agent skill. It gives you a filled first month for a new helper, contractor or intern and checks your plan for logins that come too late, vague tasks and more of your time than you have. It also plans the messages before a training. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
 
-<h3>Weekends are skipped for you</h3>
+<h3>A plan that looks fine, checked</h3>
 
-<img align="right" src="assets/row-1.svg" alt="Weekends are skipped for you: a captured run" width="470">
+A chat writes you a friendly 30-60-90 plan. It does not add up your own hours or see that Tuesday's task needs a login
+that comes on Thursday. A small script does. The picture above is a real run on the invented draft in `examples/`.
 
-A reminder that falls on a Saturday moves to the working day before.
+<h3>A filled month, not a template</h3>
 
-<br clear="all">
-
-<h3>One review a week for the manager</h3>
-
-<img align="right" src="assets/row-2.svg" alt="One review a week for the manager: quoted from the worked example" width="470">
-
-The new joiner keeps a private daily log and the manager gets only the weekly review.
-
-<br clear="all">
-
-<h3>What their AI tools may read</h3>
-
-<img align="right" src="assets/row-3.svg" alt="What their AI tools may read: quoted from the worked example" width="470">
-
-You give facts about the company and withhold the prompts, secrets and customer data.
-
-<br clear="all">
-
-<h3>One guide, three formats</h3>
-
-<img align="right" src="assets/row-4.svg" alt="One guide, three formats: quoted from the worked example" width="470">
-
-A web page, a one-page printed sheet and a longer print version all come from one source.
-
-<br clear="all">
+Forty tasks over 20 days, each with a way to see that it is finished. A day-one page on one side of paper, five
+questions for Fridays, the signs on day 10 that it is not working and what to say on that day.
 
 **What it won't do:** writing a customer-facing help centre (use the [Knowledge Base Engineer Agent](https://github.com/bhaweshtibrewal/knowledge-base-engineer-agent)) or hiring and role charters (use the [Head of People Agent](https://github.com/bhaweshtibrewal/head-of-people-agent)).
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
 
-1. Builds a day-one guide for the screen, a single printed sheet and a longer print version.
-2. Writes a 30-60-90 plan with pillars, monthly ships, one update rhythm and a delegation table.
-3. Draws the give-and-withhold line for any context pack a new person or their AI tools receive.
-4. Builds a partner training countdown (`scripts/countdown.py`) with an invitee track, a registrant track, day-of nudges, recordings and feedback.
-5. Drafts every message for a person to send.
-6. **Self-setup.** On first use it reads `.crew/profile.md` and `.crew/training-onboarding-designer-agent.md`, detects what it can and asks at most 4 questions with defaults (never a secret, never over your edits).
+1. **A filled first month.** Tasks, logins and the day-one page for one helper, ready to change.
+2. **The check.** Full and empty days, late or needless logins, vague tasks and your own hours each week.
+3. **Fridays, day 10 and day 20.** Five questions, a table of signs, the words for a hard talk and a decision.
+4. **Days 31 to 90.** The shape of the plan and a table of who owns what.
+5. **A context pack.** What a new person's AI tools may read and what to hold back.
+6. **A training on a date.** Invitations, reminders and follow-ups counted back from the day.
 
-The script uses only the Python standard library. It plans and never sends. Run the tests with `python3 tests/run_all.py`.
+The worked example is in `references/worked-example.md`.
 
 </details>
 
 <details>
 <summary><b>Repeat the runs on this page</b></summary>
 
-Every terminal on this page is a captured run of the files in this repo. Nothing in it was edited, long lines are only
-wrapped. To repeat them:
+The terminal at the top is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat it:
 
 ```bash
 git clone https://github.com/bhaweshtibrewal/training-onboarding-designer-agent
-cd training-onboarding-designer-agent
-python3 skills/training-onboarding-designer-agent/scripts/countdown.py --session 2026-03-18 --launch 2026-03-02 --skip-weekends
-python3 skills/training-onboarding-designer-agent/scripts/countdown.py --session 2026-03-16 --launch 2026-03-02 --skip-weekends | tail -6
+cd training-onboarding-designer-agent/examples
+python3 -I ../skills/training-onboarding-designer-agent/scripts/first_month.py draft-plan.csv --access draft-access.csv --hours-day 3 --my-hours 3
 ```
 
 </details>
@@ -116,9 +93,9 @@ Setup lines for other clients are in the [MCP server README](https://github.com/
 ## First run
 
 Install it and ask for a task. The first time, it looks for `.crew/profile.md` (facts every crew member shares) and
-`.crew/training-onboarding-designer-agent.md` (this role's answers). If they are missing it detects what it can from your project, asks at most
-4 short questions with a default for each and shows what it will save before saving it. Say "skip" to use the
-defaults and get the task done now, or "reconfigure" later to change the answers. It never stores a secret (only the
+`.crew/training-onboarding-designer-agent.md` (this role's answers). If they are missing it uses its
+defaults, does the task and then offers to save your answers, showing every line first. Say "reconfigure" later to
+change them. It never stores a secret (only the
 name of an environment variable) and never overwrites a line you edited.
 
 ## How it works
@@ -126,21 +103,21 @@ name of an environment variable) and never overwrites a line you edited.
 1. The skill is one folder: `skills/training-onboarding-designer-agent/SKILL.md`.
 2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
 3. It follows the written workflow step by step and asks only for what is missing.
-4. The skill is plain Markdown: no binary, no background process and no account.
+4. The skill is Markdown plus `scripts/first_month.py` and `scripts/countdown.py`, Python with the standard library only. It uses no network, no background
+   process and no account.
 
 ## Rules it follows
 
 From `SKILL.md`, word for word:
 
-- Work in short, plain sentences.
-- Ask only what you need. If the user gave enough, go ahead and say what you assumed.
-- Never invent facts, numbers or quotes.
-- Draw delegation lines in writing. Say what the person owns, what they only watch and what is someone else's.
+- Every task has a "done when" that both can look at. "Understands" and "is familiar with" are not that.
+- Nothing is planned that needs a login which is not ready. No access without a task that uses it.
+- The founder's hours are a hard limit. A plan that breaks it is wrong, however good it reads.
 - Never promise a perk, kit or programme that does not exist yet. Write "to introduce" until it does.
-- A context pack for a new person holds what is true about the company. It never holds how things are made, secrets, customer data or private numbers.
-- Do not teach from assumptions. Hold a training module back until real examples or evidence exist.
-- One update rhythm agreed up front. No daily status reports unless the manager asks.
+- A context pack holds what is true about the company. Never secrets, customer data, private numbers or how things are
+  made.
 - Messages to real people are sent by a person after review.
+- Pay, notice and intern rules differ by country. Give general information and say who checks it.
 
 </details>
 
@@ -151,15 +128,17 @@ From `SKILL.md`, word for word:
 
 The skill loads when a request looks like one of these:
 
+- "My first helper starts Monday. Plan the first month."
 - "Plan the first 90 days for our new marketing intern."
 - "Make a day-one guide for new joiners. We print it too."
-- "We train partner staff in two weeks. Plan the invitations and reminders."
+- "It is day 10 and I have doubts. Is it working?"
 - "What should a new joiner's AI tools be allowed to read about us?"
-- "Turn our onboarding into a simple programme with check-ins."
+- "We train partner staff in two weeks. Plan the invitations and reminders."
 
 ## Example prompts
 
 ```text
+My first helper starts Monday, 3 hours a day on support mail. I have 3 hours a week for them. Plan the first month.
 Plan the first 90 days for a part-time marketing intern. They must not touch our CRM or outreach tools.
 
 We train 80 partner staff on 2027-03-17 and start inviting on 2027-03-03. Build the countdown and draft every message.
@@ -208,7 +187,7 @@ Helper scripts run only where the agent can run code. The Gemini app and the Cla
 
 ### What is Training Onboarding Designer Agent?
 
-Training Onboarding Designer Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It builds onboarding and training for new joiners, interns and partner staff: a day-one guide, a 30-60-90 plan with clear delegation lines, a give-and-withhold list for context packs and partner training run on a countdown from the session day.
+Training Onboarding Designer Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It gives you a filled first month for a new helper and checks your plan for logins that come too late, vague tasks and more of your time than you have. It also plans the messages before a training.
 
 ### Is Training Onboarding Designer Agent a Claude skill?
 
@@ -285,9 +264,11 @@ Installer commands change between versions. If one fails, check it against your 
 ## Repo layout
 
 ```text
-skills/training-onboarding-designer-agent/SKILL.mdthe workflow (Agent Skills format)
-skills/training-onboarding-designer-agent/scripts/countdown.py
-skills/training-onboarding-designer-agent/references/day-one guide, 30-60-90, context pack, countdown
+skills/training-onboarding-designer-agent/SKILL.md   the workflow (Agent Skills format)
+skills/training-onboarding-designer-agent/scripts/first_month.py   hours, logins and vague tasks in a first month
+skills/training-onboarding-designer-agent/scripts/countdown.py   dates counted back from a session
+examples/                         invented input files for the runs on this page
+skills/training-onboarding-designer-agent/references/   a filled first month, the printed guide, 30-60-90, context pack, countdown
 tests/                            offline tests: python3 tests/run_all.py
 AGENTS.md                         the same workflow for other agents
 tools/check_repo.py               lint: leaks, ids, contact details, house style
