@@ -2,6 +2,12 @@
 
 All notable changes to Training and Onboarding Designer Agent are listed here. Versions follow semantic versioning.
 
+## v0.6.1
+
+- The page has a new title: "Training Onboarding Designer: give every new person a clear first month". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+- `tools/check_repo.py` is the crew's current copy.
+
 ## v0.6.0
 
 - New: a filled first month for one helper, with a day-one page, 40 tasks as a CSV, the logins, five Friday questions, signs on day 10 with the words for a hard talk and a day 20 decision.
