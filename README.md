@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Training Onboarding Designer Agent: Builds onboarding and training for new joiners, interns and partner staff. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <img src="assets/header-light.png" alt="Training Onboarding Designer Agent: Your first helper starts Monday. Find what will go wrong before they do. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Training Onboarding Designer Agent: AI onboarding and training planner
@@ -15,13 +15,37 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of first_month.py on an invented draft plan: twelve things to fix, among them a login that comes a day late, 6h20 of the founder in a week with 3 hours and a payment account no task needs." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of first_month.py on an invented draft plan: a login that comes a day late, too many of the founder's hours and vague tasks." width="100%"></picture></p>
 
 </div>
 
 **Training Onboarding Designer Agent** is a free, open-source AI agent skill. It gives you a filled first month for a new helper, contractor or intern and checks your plan for logins that come too late, vague tasks and more of your time than you have. It also plans the messages before a training. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
+
+<h3>Every task has an end you can see</h3>
+
+<img align="right" src="assets/row-1.svg" alt="Every task has an end you can see: quoted from the worked example" width="470">
+
+Forty tasks over 20 days are filled in. Each says what is there when it is done.
+
+<br clear="all">
+
+<h3>Day 10: is it working?</h3>
+
+<img align="right" src="assets/row-2.svg" alt="Day 10: is it working?: quoted from the worked example" width="470">
+
+Both of you fill in the same signs. One "act now" means you say it the same day.
+
+<br clear="all">
+
+<h3>What their AI tools may read</h3>
+
+<img align="right" src="assets/row-3.svg" alt="What their AI tools may read: quoted from the worked example" width="470">
+
+You give facts about the company and withhold the prompts, secrets and customer data.
+
+<br clear="all">
 
 **What it won't do:** writing a customer-facing help centre (use the [Knowledge Base Engineer Agent](https://github.com/bhaweshtibrewal/knowledge-base-engineer-agent)) or hiring and role charters (use the [Head of People Agent](https://github.com/bhaweshtibrewal/head-of-people-agent)).
 
@@ -52,13 +76,13 @@ The worked example is in `references/worked-example.md`.
 <details>
 <summary><b>Repeat the runs on this page</b></summary>
 
-The terminal at the top is a captured run of the files in this repo. Nothing in it was edited, long lines are only
-wrapped. To repeat it:
+Every terminal on this page is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat them:
 
 ```bash
 git clone https://github.com/bhaweshtibrewal/training-onboarding-designer-agent
 cd training-onboarding-designer-agent/examples
-python3 -I ../skills/training-onboarding-designer-agent/scripts/first_month.py draft-plan.csv --access draft-access.csv --hours-day 3 --my-hours 3
+python3 -I ../skills/training-onboarding-designer-agent/scripts/first_month.py draft-plan.csv --access draft-access.csv --hours-day 3 --my-hours 3 | head -16
 ```
 
 </details>
