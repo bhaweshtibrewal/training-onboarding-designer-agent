@@ -97,6 +97,20 @@ there, read them first. If not, use the defaults below, do the task and offer to
   one note and an offer to refresh. In a chat app, print the answers as one block to save and paste next time.
 
 
+## Improve the crew
+
+When you learn something that would make this agent better for everyone (a clearer step, a missing check, a better
+default), offer it to the user as a suggestion. Keep it general and reusable: no client names, code, data, file
+paths or secrets.
+
+- Show the user the exact text you would send. Send it only after they say yes to that text.
+- If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `training-onboarding-designer-agent` and the
+  text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
+  suggestions are not open yet, use the GitHub route it shows.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/training-onboarding-designer-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
+- The maker reviews every suggestion before anything changes. What is sent and kept:
+  https://bhaweshtibrewal.com/ai-agents/privacy/
 
 ## References
 

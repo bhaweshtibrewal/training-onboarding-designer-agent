@@ -23,20 +23,20 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 ## What it does
 
-<h3>A plan that looks fine, checked</h3>
-
-A chat writes you a friendly 30-60-90 plan. It does not add up your own hours or see that Tuesday's task needs a login
-that comes on Thursday. A small script does. The picture above is a real run on the invented draft in `examples/`.
-
-<h3>A filled month, not a template</h3>
-
-Forty tasks over 20 days, each with a way to see that it is finished. A day-one page on one side of paper, five
-questions for Fridays, the signs on day 10 that it is not working and what to say on that day.
-
 **What it won't do:** writing a customer-facing help centre (use the [Knowledge Base Engineer Agent](https://github.com/bhaweshtibrewal/knowledge-base-engineer-agent)) or hiring and role charters (use the [Head of People Agent](https://github.com/bhaweshtibrewal/head-of-people-agent)).
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
+
+### A plan that looks fine, checked
+
+A chat writes you a friendly 30-60-90 plan. It does not add up your own hours or see that Tuesday's task needs a login
+that comes on Thursday. A small script does. The picture at the top is a real run on the invented draft in `examples/`.
+
+### A filled month, not a template
+
+Forty tasks over 20 days, each with a way to see that it is finished. A day-one page on one side of paper, five
+questions for Fridays, the signs on day 10 that it is not working and what to say on that day.
 
 1. **A filled first month.** Tasks, logins and the day-one page for one helper, ready to change.
 2. **The check.** Full and empty days, late or needless logins, vague tasks and your own hours each week.

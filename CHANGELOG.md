@@ -7,6 +7,7 @@ All notable changes to Training and Onboarding Designer Agent are listed here. V
 - New: a filled first month for one helper, with a day-one page, 40 tasks as a CSV, the logins, five Friday questions, signs on day 10 with the words for a hard talk and a day 20 decision.
 - New: `first_month.py` checks a plan for days that are too full or empty, a login that comes too late, access nobody needs, a task nobody can call finished and a week that takes more of your time than you have. It also lists what to take back on the last day.
 - New: `references/worked-example.md`, a plan that looked fine and had twelve problems.
+- `SKILL.md` says again how to offer an improvement: you see the exact text and it is sent only after your yes.
 - The path for one founder comes first. `SKILL.md` gives a result before it asks questions. The 30-60-90 plan, the printed guide, the context pack and the training countdown stay in `references/`.
 
 ## v0.5.0
