@@ -112,7 +112,7 @@ def clock(value):
 
 
 def split(value):
-    return [x.strip() for x in (value or "").split(";") if x.strip()]
+    return [x.strip() for x in (value or "").split(";") if x.strip().lower() not in ("", "-", "none", "nothing", "n/a")]
 
 
 def load(plan_path, access_path):
@@ -120,15 +120,15 @@ def load(plan_path, access_path):
     for row in read_table(plan_path, PLAN, ("day", "task", "minutes", "done", "needs", "you")):
         day, spent, you = whole(row["day"]), whole(row["minutes"]), whole(row["you"] or "0")
         wrong = [f for f, v in (("day", day), ("minutes", spent), ("you", you)) if v is None]
-        if wrong or day < 1 or day != int(day):
+        if wrong or not 1 <= day <= 999 or day != int(day):
             bad.append(f"plan line {row['_line']} {row['task'][:40]}: {' and '.join(wrong) or 'day'} is not a plain number (a day is 1, 2, 3)")
         else:
             rows.append(dict(day=int(day), task=row["task"].rstrip(".?!"), minutes=spent, done=row["done"], needs=split(row["needs"]), you=you,
-                             result=(row.get("result") or "").lower() in ("yes", "y", "x", "1")))
+                             result=(row.get("result") or "").lower() in ("yes", "y", "x", "1", "true", "\u2713", "\u2714")))
     if access_path:
         for row in read_table(access_path, ACCESS, ("name", "ready")):
             ready = whole(row["ready"])
-            if ready is None:
+            if ready is None or ready != int(ready):
                 bad.append(f"access line {row['_line']} {row['name'][:40]}: ready must be a working day such as 0 or 3")
             else:
                 access[row["name"].lower()] = (row["name"], int(ready))

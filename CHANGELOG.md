@@ -2,6 +2,16 @@
 
 All notable changes to Training and Onboarding Designer Agent are listed here. Versions follow semantic versioning.
 
+## v0.6.3
+
+- `countdown.py` gives everybody the joining link. Before, a person who registered in the last two days got no message with it. The same went for a launch on the day before the session.
+- A person who registers on the session day also gets "starts soon" and "we have started".
+- With `--skip-weekends` a session on a Saturday keeps its "starts soon" on the Saturday. Before, it went out on Friday. An invitation no longer goes out on a weekend when a working day is left before the session.
+- An invitee no longer gets the invitation and a reminder on the same day.
+- Dates in the wrong order give one line and not a crash.
+- `first_month.py` reads "none" or "-" under needs as no login needed. A ticked box from a spreadsheet counts as a result.
+- A day such as 46083 (a date in a spreadsheet's own numbers) is listed as not read. Before, it printed thousands of empty days. A login that is ready on day 3.5 is listed as not read and no longer cut to 3.
+
 ## v0.6.2
 
 - The public text no longer names specific AI tools: it says any AI assistant or agent.
