@@ -1,7 +1,7 @@
 {
   "name": "training-onboarding-designer-agent",
   "description": "Use when someone new needs a plan: your first helper, contractor or intern starts Monday, the first month or first 90 days, a day-one guide that prints on one sheet, a check on day 10 if it is working, two weeks of invitations and reminders before a partner training or a decision on what a new joiner's AI tools may read about you. Gives a filled first month to change, with a day-one page, tasks with a way to see each is finished, Friday questions and the words for a hard talk. A small script finds a login that comes too late, a week that takes more of your time than you have, a vague task and access nobody needs. Also builds a countdown calendar for a training. Not for writing a customer-facing help centre (use knowledge-base-engineer-agent) or hiring and role charters (use head-of-people-agent).",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "author": {
     "name": "Bhawesh Tibrewal"
   },

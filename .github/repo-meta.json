@@ -1,5 +1,5 @@
 {
-  "description": "Training Onboarding Designer Agent: a free, open-source AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It gives you a filled first month for a new helper and checks your plan for logins that come too late, vague tasks and more of your time than you have. It also plans the messages before a training. Apache-2.0.",
+  "description": "Training Onboarding Designer Agent: a free, open-source AI agent skill for any AI assistant or agent. It gives you a filled first month for a new helper and checks your plan for logins that come too late, vague tasks and more of your time than you have. It also plans the messages before a training. Apache-2.0.",
   "homepage": "https://bhaweshtibrewal.com/ai-agents/training-onboarding-designer-agent/",
   "topics": [
     "training",
@@ -12,16 +12,13 @@
     "people",
     "lms",
     "agent-skills",
-    "claude-skills",
-    "claude-code-skill",
     "open-source",
-    "codex-skills",
-    "chatgpt-skills",
-    "gemini-skills",
-    "cursor-skills",
-    "copilot-skills",
     "ai-agent-skills",
-    "xtarvrse"
+    "xtarvrse",
+    "ai-assistant",
+    "agent-skill",
+    "skill-md",
+    "ai-coding-agent"
   ],
   "social_preview": "assets/social-preview.png"
 }

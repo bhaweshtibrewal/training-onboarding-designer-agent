@@ -1,18 +1,18 @@
 # Training Onboarding Designer Agent
 
-> Training Onboarding Designer Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. Your first helper starts Monday. Find what will go wrong before they do. Gives a filled first month to change, with a day-one page, tasks with a way to see each is finished, Friday questions and the words for a hard talk. A small script finds a login that comes too late, a week that takes more of your time than you have, a vague task and access nobody needs. Free under Apache-2.0.
+> Training Onboarding Designer Agent: an AI agent skill for any AI assistant or agent. Your first helper starts Monday. Find what will go wrong before they do. Gives a filled first month to change, with a day-one page, tasks with a way to see each is finished, Friday questions and the words for a hard talk. A small script finds a login that comes too late, a week that takes more of your time than you have, a vague task and access nobody needs. Free under Apache-2.0.
 
 Training Onboarding Designer Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/training-onboarding-designer-agent. Apache-2.0. See NOTICE.
 Made by Bhawesh Tibrewal (https://github.com/bhaweshtibrewal). Help: https://www.linkedin.com/in/bhaweshtibrewal
-Licence: Apache-2.0. Version: 0.6.1. The skill file is the source of truth for the workflow.
+Licence: Apache-2.0. Version: 0.6.2. The skill file is the source of truth for the workflow.
 
 Self-setup: on first use it reads .crew/profile.md and .crew/training-onboarding-designer-agent.md, detects what it can and asks at most 4 questions with defaults; "reconfigure" asks again.
 ## Use it with
 
-- Claude Code, the Claude apps and the Claude API: load `skills/training-onboarding-designer-agent/SKILL.md` (Agent Skills format)
-- ChatGPT (Business, Enterprise, Healthcare and Edu) and the Gemini app: upload the skill folder as a skill
-- Codex, Antigravity, Gemini CLI, Cursor (now Grok Build), GitHub Copilot, Devin Desktop, OpenCode and goose: copy the folder into `.agents/skills/`
+- Any AI assistant or agent that loads the Agent Skills format: load `skills/training-onboarding-designer-agent/SKILL.md`
+- A chat assistant that takes skill uploads: upload the skill folder as a skill
+- A coding agent or a local agent: copy the folder into `.agents/skills/`
 - Any other agent: follow `AGENTS.md`
 
 ## Docs
@@ -24,7 +24,7 @@ Self-setup: on first use it reads .crew/profile.md and .crew/training-onboarding
 ## Install
 
 - Skills installer: `npx skills add bhaweshtibrewal/training-onboarding-designer-agent`
-- Claude Code: `/plugin marketplace add bhaweshtibrewal/training-onboarding-designer-agent` then `/plugin install training-onboarding-designer-agent@training-onboarding-designer-agent`
+- A plugin marketplace: `/plugin marketplace add bhaweshtibrewal/training-onboarding-designer-agent` then `/plugin install training-onboarding-designer-agent@training-onboarding-designer-agent`
 
 ## Optional
 
